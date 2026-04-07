@@ -1,0 +1,19 @@
+.card {
+  display:flex;
+  flex: 1 1 0;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--accent-bg);
+  border-radius:5px;
+  border: 1px solid var(--accent);
+  height: 20vh;
+  text-shadow: 0 0 0 #00000000;
+  transition:2s;
+}
+.card:hover {
+  flex: 3 1 0;
+  font-size: 2em;
+  height: 22vh;
+  color:var(--accent);
+  text-shadow: 0 0 1em var(--accent);
+}
